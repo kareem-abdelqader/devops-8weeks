@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+
+# Secrets - NEVER commit these
+config.php
+*.pem
+.env
+*~
