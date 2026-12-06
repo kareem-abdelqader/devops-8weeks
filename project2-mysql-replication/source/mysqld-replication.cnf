@@ -1,0 +1,10 @@
+# Source server (app-source) - replication settings
+# Added under [mysqld] in:
+#   /etc/mysql/mysql.conf.d/mysqld.cnf
+# Original file backed up as mysqld.cnf.bak before editing.
+
+[mysqld]
+bind-address            = 127.0.0.1,172.31.47.119
+mysqlx-bind-address     = 127.0.0.1
+server_id               = 1
+log_bin                 = binlog

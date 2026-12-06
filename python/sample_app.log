@@ -1,0 +1,8 @@
+2026-12-06 10:00:01 INFO Application started
+2026-12-06 10:00:05 INFO Connected to database
+2026-12-06 10:05:12 WARNING Slow query took 3.2 seconds
+2026-12-06 10:07:44 ERROR Failed to connect to replica
+2026-12-06 10:07:45 INFO Retrying connection
+2026-12-06 10:08:01 WARNING Disk usage above 80 percent
+2026-12-06 10:10:30 ERROR Backup file not found
+2026-12-06 10:12:00 INFO Backup completed
