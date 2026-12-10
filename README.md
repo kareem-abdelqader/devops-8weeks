@@ -1,11 +1,53 @@
-# DevOps / Cloud Engineering - 8 Week Hands-on Plan
+# DevOps & Cloud Engineering Portfolio
 
-Real projects built step by step, with security and verification at every stage.
+Hands-on DevOps and Cloud Engineering projects focused on building, securing, automating, and managing real-world infrastructure.
+
+This repository documents practical projects, technical implementations, testing, troubleshooting, and continuous learning.
+
+## Projects
 
 | # | Project | Status |
 |---|---|---|
-| 1 | [Secure LAMP stack on AWS EC2](project1-lamp-stack/) | Done - approved by mentor |
-| 2 | MySQL Master/Slave replication + backups | In progress |
+| 1 | [Secure LAMP Stack on AWS EC2](project1-lamp-stack/) | Completed |
+| 2 | [MySQL Master–Replica Replication & Backup Automation](project2-mysql-replication/) | In Progress |
 
-## Python Track
-Daily Python practice for DevOps tasks: see [python/](python/).
+## Python Practice Track
+
+Practical Python exercises focused on DevOps automation, file handling, logging, validation, and system operations.
+
+Explore the [Python directory](python/).
+
+## Technical Focus
+
+- Cloud Infrastructure – AWS
+- Linux System Administration
+- Web Server Configuration – Apache
+- Database Administration – MySQL
+- Infrastructure Security
+- Bash & Python Automation
+- Database Replication and Backup Strategies
+- Git & GitHub
+
+## Repository Structure
+
+```text
+devops-cloud-engineering-portfolio/
+│
+├── project1-lamp-stack/
+│
+├── project2-mysql-replication/
+│
+├── python/
+│
+├── .gitignore
+│
+└── README.md
+```
+
+## Project Documentation
+
+Each project includes its own documentation, architecture, implementation details, configuration examples, and verification steps.
+
+---
+
+**Focus:** Practical implementation, security, automation, reliability, and continuous improvement.
